@@ -57,6 +57,7 @@
             // cmbSetor
             // 
             cmbSetor.FormattingEnabled = true;
+            cmbSetor.Items.AddRange(new object[] { "RH", "Financeiro", "Gerencia", "TI" });
             cmbSetor.Location = new Point(157, 132);
             cmbSetor.Name = "cmbSetor";
             cmbSetor.Size = new Size(151, 28);
@@ -65,6 +66,7 @@
             // cmbPrioridade
             // 
             cmbPrioridade.FormattingEnabled = true;
+            cmbPrioridade.Items.AddRange(new object[] { "Baixa", "Média", "Alta" });
             cmbPrioridade.Location = new Point(157, 189);
             cmbPrioridade.Name = "cmbPrioridade";
             cmbPrioridade.Size = new Size(151, 28);
@@ -73,6 +75,7 @@
             // cmbStatus
             // 
             cmbStatus.FormattingEnabled = true;
+            cmbStatus.Items.AddRange(new object[] { "Aberto", "Em andamento", "Resolvido" });
             cmbStatus.Location = new Point(157, 266);
             cmbStatus.Name = "cmbStatus";
             cmbStatus.Size = new Size(151, 28);
@@ -88,6 +91,7 @@
             // cmbTipo
             // 
             cmbTipo.FormattingEnabled = true;
+            cmbTipo.Items.AddRange(new object[] { "Hardware", "Software", "Rede", "Acesso/senha", "Impressora", "Outros" });
             cmbTipo.Location = new Point(157, 329);
             cmbTipo.Name = "cmbTipo";
             cmbTipo.Size = new Size(151, 28);
